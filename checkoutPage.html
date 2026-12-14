@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Checkout Page</title>
+</head>
+
+<body>
+    <header>
+        <h1>Checkout</h1>
+        <figure>
+            <img src="img\basket.webp" alt="shopping trolly">
+            <figcaption>Secure Your Payment</figcaption>
+        </figure>
+        <nav>
+            <ul>
+                <li><a href="#your cart">Your Cart</a></li>
+                <li><a href="#payment-info">Payment Information</a></li>
+            </ul>
+        </nav>
+</header>
+<main>
+    <section id="your cart">
+        <h2>Your Cart</h2>
+        <figure>
+            
+        <img src="img\s27phone.webp" width="60" height="50">
+        <img src="img\powerbank.webp" alt="rectangular black powerbank" width="60" height="50">
+        <img src="img\phone cover.webp" alt="magnetic phone cover" width="60" height="50">
+        <figcaption>Purchased Items</figcaption>
+        </figure>
+        <table>
+            <caption>Product Lists</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Item</th>
+                    <th scope="col">Quantity</th>
+                    
+                    <th scope="col">Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Power Bank</td>
+                     <td>1</td>
+                      <td>&dollar;40</td>
+                </tr>
+                <tr>
+                    <td>Power Bank</td>
+                    <td>1</td>
+                    <td>&dollar;50</td>
+                </tr>
+                <tr>
+                    <td>Phone Cover</td>
+                    <td>1</td>
+                    <td>&dollar;15</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <td colspan="2">Total</td>
+                <td>&dollar;105</td>
+            </tfoot>
+            </table>
+    </section>
+    <section id="payment-info">
+       
+        <h2>Payment Information</h2>
+       <figure>  <img src="img\paypal_PNG20.png" alt="paypal" width="60" height="50">
+        <img src="img\mastercard_PNG23.png" alt="mastercard" width="60" height="50">
+        <img src="img\ebay.webp" alt="ebay" width="60" height="50">
+        <figcaption>Payment Options</figcaption></figure>
+        <form action="" method="POST">
+           <label for="card-name">Card Holder:</label>
+           <input required size="30" placeholder="e.g., Paul Munene" type="text" id="card-name" name="card-name"
+    > 
+    <label for="card-number">Card Number:</label>
+    <input type="text" id="card-number" name="card-number" required size="30" inputmode="numeric" pattern="[0-9]{16}" aria-describedby="card-number-help" >
+    <p id="card-number-help">Enter your 16-digit card number. </p>
+      <label for="expiry-date">Expiry Date</label>
+  <input
+    type="text"
+    id="expiry-date"
+    placeholder="MM/YY"
+    maxlength="5"
+    pattern="(0[1-9]|1[0-2])\/[0-9]{2}"
+    required
+    size="30"
+  >
+    <label>CVC<span aria-hidden="true">*</span></label>
+    <input type="text" id="cvc" name="cvc" placeholder="123" maxlength="4" pattern="[0-9]{3,4}" required size="30">
+    <button type="submit">Proceed</button>
+            </form>
+    </section>
+
+    </main>
+</body>
+
+</html>
